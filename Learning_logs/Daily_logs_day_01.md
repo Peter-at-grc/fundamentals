@@ -67,4 +67,4 @@ Nothing. The repository is healthy.
 
 ### Next
 
-- [ ] Set up 2FA on my GitHub account
+- [x] Set up 2FA on my GitHub account

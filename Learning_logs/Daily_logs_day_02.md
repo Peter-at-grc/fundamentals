@@ -68,5 +68,5 @@ Nothing. Everything is in a stable state.
 
 ### Next
 
-- [ ] Learn about commit messages and their standards
-- [ ] Open a pull request for `Trial_branch`, merge it, then delete the branch
+- [x] Learn about commit messages and their standards
+- [x] Open a pull request for `Trial_branch`, merge it, then delete the branch
